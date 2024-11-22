@@ -1,3 +1,6 @@
+
+![image](https://github.com/user-attachments/assets/68047f50-55be-4507-9f2e-0340a2ef32b3)
+
 Welcome to the 5-Day-GenAI wiki!
 
 # 5-Day Gen AI Intensive
